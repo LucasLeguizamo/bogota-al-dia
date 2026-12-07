@@ -3,6 +3,9 @@ id,codigo,nombre,troncal,tipo,latitud,longitud,biciparqueadero,wifi
 "estacion-07104","07104","7 de Agosto","NQS","portal",4.65729068,-74.07766289,false,false
 "estacion-02200","02200","Alcalá – Colegio S. Tomás Dominicos","Autonorte","portal",4.7211573,-74.05145388,false,false
 "estacion-07005","07005","Alquería","NQS","portal",4.59425849,-74.13427126,false,false
+"estacion-11000","11000","Alquería Textil","Avenida 68","portal",4.59779321,-74.13642816,false,false
+"estacion-11002","11002","Av 68 L1M","Avenida 68","portal",4.60932882,-74.12905127,false,false
+"estacion-11009","11009","AV Esperanza","Avenida 68","portal",4.64803576,-74.10766458,false,false
 "estacion-10002","10002","AV. 1 Mayo","Cr 7-10","portal",4.57693711,-74.09370652,false,false
 "estacion-04104","04104","AV. 68","Calle 80","portal",4.68572564,-74.08046904,false,false
 "estacion-05102","05102","AV. Américas - AV. Boyacá","Americas","portal",4.6301134,-74.13422505,false,false
@@ -15,14 +18,18 @@ id,codigo,nombre,troncal,tipo,latitud,longitud,biciparqueadero,wifi
 "estacion-08002","08002","Biblioteca","Tunal","portal",4.5703019,-74.13038805,false,false
 "estacion-05002","05002","Biblioteca Tintal","Americas","portal",4.63789939,-74.1593448,false,false
 "estacion-10005","10005","Bicentenario","Cr 7-10","intermedia",4.59402109,-74.08183585,false,false
+"estacion-11008","11008","Bomberos Bogotá","Avenida 68","portal",4.6432916,-74.11224904,false,false
 "estacion-07010","07010","Bosa","Soacha","portal",4.59687865,-74.18122466,false,false
+"estacion-11012","11012","Bosque Popular","Avenida 68","portal",4.67116338,-74.08975519,false,false
 "estacion-07109","07109","CAD","NQS","portal",4.62341044,-74.08416734,false,false
 "estacion-02300","02300","Calle 100 - Marketmedios","Autonorte","portal",4.68394667,-74.05769591,false,false
 "estacion-02205","02205","Calle 106 - Maletas Explora","Autonorte","portal",4.6929819,-74.05617838,false,false
 "estacion-02202","02202","Calle 127 - L'Oréal Paris","Autonorte","portal",4.7046405,-74.05422923,false,false
+"estacion-11007","11007","Calle 13","Avenida 68","portal",4.6386972,-74.11690052,false,false
 "estacion-02105","02105","Calle 142","Autonorte","portal",4.72685125,-74.0505097,false,false
 "estacion-02104","02104","Calle 146","Autonorte","portal",4.73089336,-74.04982164,false,false
 "estacion-02102","02102","Calle 161","Autonorte","portal",4.74191284,-74.04798602,false,false
+"estacion-11003","11003","Calle 18 Sur","Avenida 68","portal",4.61450865,-74.12740531,false,false
 "estacion-02001","02001","Calle 187","Autonorte","portal",4.76333017,-74.04440387,false,false
 "estacion-09111","09111","Calle 19","Caracas","portal",4.60786106,-74.07685817,false,false
 "estacion-09114","09114","Calle 26 Atrio","Caracas","portal",4.6166449,-74.07215189,false,false
@@ -34,12 +41,16 @@ id,codigo,nombre,troncal,tipo,latitud,longitud,biciparqueadero,wifi
 "estacion-09122","09122","Calle 72","Caracas","portal",4.65823884,-74.06206854,false,false
 "estacion-07102","07102","Calle 75","NQS","portal",4.67015567,-74.07131021,false,false
 "estacion-09123","09123","Calle 76","Caracas","portal",4.66303046,-74.06126016,false,false
+"estacion-11004","11004","Calle 8 Sur","Avenida 68","portal",4.61887975,-74.12601633,false,false
 "estacion-02303","02303","Calle 85 – GATO DUMAS","Autonorte","portal",4.6723151,-74.05964002,false,false
 "estacion-07106","07106","Campín - UAN","NQS","portal",4.64539603,-74.07869913,false,false
 "estacion-06103","06103","CAN - British Council","Calle 26","portal",4.64688089,-74.09904759,false,false
+"estacion-11019","11019","Carrera 11","Avenida 68","portal",4.68328099,-74.04462074,false,false
+"estacion-11018","11018","Carrera 19","Avenida 68","portal",4.6861588,-74.05341559,false,false
 "estacion-12001","12001","Carrera 43 - Comapan","Americas","portal",4.62280517,-74.10141668,false,false
 "estacion-04106","04106","Carrera 47","Calle 80","portal",4.67800634,-74.07364067,false,false
 "estacion-04105","04105","Carrera 53","Calle 80","portal",4.68182095,-74.07740128,false,false
+"estacion-11020","11020","Carrera 7","Avenida 68","portal",4.68046803,-74.03924376,false,false
 "estacion-04002","04002","Carrera 90","Calle 80","portal",4.70468167,-74.10456241,false,false
 "estacion-07002","07002","CC Paseo Villa del Río - Madelena","NQS","portal",4.59625493,-74.15687517,false,false
 "estacion-12002","12002","CDS - Carrera 32","Americas","portal",4.61613269,-74.09395282,false,false
@@ -54,6 +65,7 @@ id,codigo,nombre,troncal,tipo,latitud,longitud,biciparqueadero,wifi
 "estacion-9005","9005","Danubio","Caracas","portal",4.54365084,-74.12089669,false,false
 "estacion-14001","14001","De La Sabana","Americas","portal",4.60543098,-74.0818916,false,false
 "estacion-05107","05107","Distrito Grafiti","Americas","portal",4.6278859,-74.11158095,false,false
+"estacion-11005","11005","El Galán","Avenida 68","portal",4.62581657,-74.12370742,false,false
 "estacion-06101","06101","El Tiempo – Cámara de Comercio de Bogotá","Calle 26","portal",4.65708058,-74.10562544,false,false
 "estacion-04107","04107","Escuela Militar","Calle 80","portal",4.67545572,-74.06966011,false,false
 "estacion-04103","04103","Ferias","Calle 80","portal",4.69089972,-74.08458441,false,false
@@ -68,16 +80,21 @@ id,codigo,nombre,troncal,tipo,latitud,longitud,biciparqueadero,wifi
 "estacion-09108","09108","Hospital","Caracas","portal",4.59504554,-74.08622014,false,false
 "estacion-03007","03007","Humedal Córdoba","Suba","portal",4.70653717,-74.07114047,false,false
 "estacion-05008","05008","Islandia","TZ022","intermedia",4.61434757,-74.19374374,false,false
+"estacion-11013","11013","J. J. Vargas","Avenida 68","portal",4.6759131,-74.08691843,false,false
 "estacion-03001","03001","La Campiña","Suba","portal",4.74254284,-74.09105627,false,false
 "estacion-07101","07101","La Castellana","NQS","portal",4.67561896,-74.06444795,false,false
 "estacion-07506","07506","La Despensa","Soacha","portal",4.59460134,-74.18811596,false,false
+"estacion-11015","11015","La Floresta","Avenida 68","portal",4.68725383,-74.07493999,false,false
+"estacion-11001","11001","La Fragua","Avenida 68","portal",4.60406688,-74.13228125,false,false
 "estacion-14005","14005","Las Aguas - Centro Colombo Americano","Eje Ambiental","cabecera",4.60257975,-74.06840143,false,false
 "estacion-10007","10007","Las Nieves","Cr 7-10","portal",4.60606079,-74.07431885,false,false
 "estacion-07505","07505","León XIII","Soacha","portal",4.59217919,-74.19313846,false,false
+"estacion-11016","11016","Los Andes","Avenida 68","portal",4.68947071,-74.06690639,false,false
 "estacion-05009","05009","Los Laureles","TZ022","intermedia",4.61109139,-74.20232841,false,false
 "estacion-05101","05101","Mandalay","Americas","portal",4.63084738,-74.14129964,false,false
 "estacion-05103","05103","Marsella","Americas","portal",4.62968561,-74.13016292,false,false
 "estacion-02103","02103","Mazurén","Autonorte","portal",4.73458516,-74.04921756,false,false
+"estacion-11014","11014","Metrópolis","Avenida 68","portal",4.68262455,-74.08067647,false,false
 "estacion-04101","04101","Minuto de Dios","Calle 80","portal",4.6966546,-74.09148174,false,false
 "estacion-06001","06001","Modelia","Calle 26","portal",4.67504413,-74.11711695,false,false
 "estacion-09001","09001","Molinos","Caracas","intermedia",4.55705944,-74.12183395,false,false
@@ -85,6 +102,7 @@ id,codigo,nombre,troncal,tipo,latitud,longitud,biciparqueadero,wifi
 "estacion-14004","14004","Museo del Oro","Eje Ambiental","portal",4.60116072,-74.07289759,false,false
 "estacion-10009","10009","Museo Nacional","Cr 7-10","portal",4.61524712,-74.06922646,false,false
 "estacion-09106","09106","Nariño","Caracas","portal",4.58628563,-74.09392637,false,false
+"estacion-11006","11006","Nicolás Esguerra","Avenida 68","portal",4.63271593,-74.12088382,false,false
 "estacion-03006","03006","Niza - Calle 127","Suba","portal",4.71193004,-74.07228152,false,false
 "estacion-06002","06002","Normandía","Calle 26","portal",4.66902134,-74.11325992,false,false
 "estacion-07008","07008","NQS - Calle 30 S","NQS","portal",4.59479179,-74.11787927,false,false
@@ -92,6 +110,8 @@ id,codigo,nombre,troncal,tipo,latitud,longitud,biciparqueadero,wifi
 "estacion-09103","09103","Olaya","Caracas","portal",4.57890853,-74.10736095,false,false
 "estacion-07110","07110","Paloquemao","NQS","portal",4.61691645,-74.08954451,false,false
 "estacion-08001","08001","Parque","Tunal","portal",4.56833577,-74.13541846,false,false
+"estacion-11010","11010","Parque Simón Bolívar","Avenida 68","portal",4.6581101,-74.09981576,false,false
+"estacion-11017","11017","Pasadena","Avenida 68","portal",4.68807859,-74.06184274,false,false
 "estacion-05001","05001","Patio Bonito","Americas","portal",4.63317191,-74.16460618,false,false
 "estacion-02204","02204","Pepe Sierra UTEL Universidad","Autonorte","portal",4.69812498,-74.05529767,false,false
 "estacion-07001","07001","Perdomo","NQS","portal",4.59577569,-74.16497116,false,false
@@ -146,6 +166,7 @@ id,codigo,nombre,troncal,tipo,latitud,longitud,biciparqueadero,wifi
 "estacion-02101","02101","Toberin - Foundever","Autonorte","portal",4.74618812,-74.04726932,false,false
 "estacion-05005","05005","Transversal 86","Americas","portal",4.63419961,-74.15206292,false,false
 "estacion-07200","07200","Tygua - San José","Calle 6","portal",4.59978261,-74.08876449,false,false
+"estacion-11011","11011","UDS","Avenida 68","portal",4.66330494,-74.09582427,false,false
 "estacion-07107","07107","Universidad Nacional","NQS","portal",4.63711879,-74.07932113,false,false
 "estacion-06111","06111","Universidades – CityU","Calle 26","cabecera",4.60464286,-74.06730954,false,false
 "estacion-07004","07004","Venecia","NQS","portal",4.59556711,-74.14264966,false,false
