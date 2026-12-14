@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/estacion-transmilenio.schema.json",
-  "generado": "2026-12-07T17:49:19.242Z",
+  "generado": "2026-12-14T23:50:05.720Z",
   "total": 173,
   "fuente": "https://gis.transmilenio.gov.co/arcgis/rest/services/Troncal/consulta_estaciones_troncales/MapServer/0",
   "licencia": "CC-BY-SA-4.0",
@@ -23,7 +23,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07104",
@@ -43,7 +43,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02200",
@@ -63,7 +63,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07005",
@@ -83,7 +83,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11000",
@@ -103,7 +103,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11002",
@@ -123,7 +123,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11009",
@@ -143,7 +143,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-10002",
@@ -163,7 +163,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04104",
@@ -183,7 +183,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05102",
@@ -203,7 +203,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04102",
@@ -223,7 +223,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04003",
@@ -243,7 +243,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07103",
@@ -263,7 +263,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07108",
@@ -283,7 +283,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06100",
@@ -303,7 +303,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05100",
@@ -323,7 +323,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-08002",
@@ -343,7 +343,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05002",
@@ -363,7 +363,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-10005",
@@ -383,7 +383,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11008",
@@ -403,7 +403,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07010",
@@ -423,7 +423,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11012",
@@ -443,7 +443,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07109",
@@ -463,7 +463,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02300",
@@ -483,7 +483,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02205",
@@ -503,7 +503,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02202",
@@ -523,7 +523,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11007",
@@ -543,7 +543,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02105",
@@ -563,7 +563,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02104",
@@ -583,7 +583,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02102",
@@ -603,7 +603,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11003",
@@ -623,7 +623,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02001",
@@ -643,7 +643,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09111",
@@ -663,7 +663,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09114",
@@ -683,7 +683,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09116",
@@ -703,7 +703,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09100",
@@ -723,7 +723,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09117",
@@ -743,7 +743,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09119",
@@ -763,7 +763,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09120",
@@ -783,7 +783,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09122",
@@ -803,7 +803,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07102",
@@ -823,7 +823,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09123",
@@ -843,7 +843,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11004",
@@ -863,7 +863,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02303",
@@ -883,7 +883,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07106",
@@ -903,7 +903,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06103",
@@ -923,7 +923,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11019",
@@ -943,7 +943,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11018",
@@ -963,7 +963,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-12001",
@@ -983,7 +983,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04106",
@@ -1003,7 +1003,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04105",
@@ -1023,7 +1023,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11020",
@@ -1043,7 +1043,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04002",
@@ -1063,7 +1063,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07002",
@@ -1083,7 +1083,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-12002",
@@ -1103,7 +1103,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06109",
@@ -1123,7 +1123,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-10003",
@@ -1143,7 +1143,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06107",
@@ -1163,7 +1163,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07112",
@@ -1183,7 +1183,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06108",
@@ -1203,7 +1203,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09002",
@@ -1223,7 +1223,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06106",
@@ -1243,7 +1243,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-10001",
@@ -1263,7 +1263,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-9005",
@@ -1283,7 +1283,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-14001",
@@ -1303,7 +1303,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05107",
@@ -1323,7 +1323,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11005",
@@ -1343,7 +1343,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06101",
@@ -1363,7 +1363,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04107",
@@ -1383,7 +1383,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04103",
@@ -1403,7 +1403,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09105",
@@ -1423,7 +1423,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07006",
@@ -1443,7 +1443,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06104",
@@ -1463,7 +1463,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04100",
@@ -1483,7 +1483,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03004",
@@ -1503,7 +1503,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07201",
@@ -1523,7 +1523,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02304",
@@ -1543,7 +1543,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09107",
@@ -1563,7 +1563,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09108",
@@ -1583,7 +1583,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03007",
@@ -1603,7 +1603,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05008",
@@ -1623,7 +1623,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11013",
@@ -1643,7 +1643,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03001",
@@ -1663,7 +1663,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07101",
@@ -1683,7 +1683,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07506",
@@ -1703,7 +1703,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11015",
@@ -1723,7 +1723,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11001",
@@ -1743,7 +1743,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-14005",
@@ -1763,7 +1763,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-10007",
@@ -1783,7 +1783,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07505",
@@ -1803,7 +1803,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11016",
@@ -1823,7 +1823,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05009",
@@ -1843,7 +1843,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05101",
@@ -1863,7 +1863,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05103",
@@ -1883,7 +1883,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02103",
@@ -1903,7 +1903,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11014",
@@ -1923,7 +1923,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04101",
@@ -1943,7 +1943,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06001",
@@ -1963,7 +1963,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09001",
@@ -1983,7 +1983,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07105",
@@ -2003,7 +2003,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-14004",
@@ -2023,7 +2023,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-10009",
@@ -2043,7 +2043,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09106",
@@ -2063,7 +2063,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11006",
@@ -2083,7 +2083,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03006",
@@ -2103,7 +2103,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06002",
@@ -2123,7 +2123,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07008",
@@ -2143,7 +2143,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07007",
@@ -2163,7 +2163,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09103",
@@ -2183,7 +2183,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07110",
@@ -2203,7 +2203,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-08001",
@@ -2223,7 +2223,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11010",
@@ -2243,7 +2243,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11017",
@@ -2263,7 +2263,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05001",
@@ -2283,7 +2283,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02204",
@@ -2303,7 +2303,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07001",
@@ -2323,7 +2323,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-10004",
@@ -2343,7 +2343,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04108",
@@ -2363,7 +2363,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-10000",
@@ -2383,7 +2383,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04000",
@@ -2403,7 +2403,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05000",
@@ -2423,7 +2423,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06000",
@@ -2443,7 +2443,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02000",
@@ -2463,7 +2463,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03000",
@@ -2483,7 +2483,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07000",
@@ -2503,7 +2503,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-08000",
@@ -2523,7 +2523,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09000",
@@ -2543,7 +2543,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05105",
@@ -2563,7 +2563,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02201",
@@ -2583,7 +2583,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-12000",
@@ -2603,7 +2603,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03010",
@@ -2623,7 +2623,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06105",
@@ -2643,7 +2643,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-04001",
@@ -2663,7 +2663,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09101",
@@ -2683,7 +2683,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09104",
@@ -2703,7 +2703,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-12003",
@@ -2723,7 +2723,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07111",
@@ -2743,7 +2743,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03013",
@@ -2763,7 +2763,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06102",
@@ -2783,7 +2783,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-10010",
@@ -2803,7 +2803,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-10008",
@@ -2823,7 +2823,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-12004",
@@ -2843,7 +2843,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03014",
@@ -2863,7 +2863,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07503",
@@ -2883,7 +2883,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-10006",
@@ -2903,7 +2903,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07113",
@@ -2923,7 +2923,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09004",
@@ -2943,7 +2943,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07009",
@@ -2963,7 +2963,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07003",
@@ -2983,7 +2983,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09003",
@@ -3003,7 +3003,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03005",
@@ -3023,7 +3023,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03011",
@@ -3043,7 +3043,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03009",
@@ -3063,7 +3063,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03012",
@@ -3083,7 +3083,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-03002",
@@ -3103,7 +3103,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09110",
@@ -3123,7 +3123,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-14003",
@@ -3143,7 +3143,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09113",
@@ -3163,7 +3163,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09115",
@@ -3183,7 +3183,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09121",
@@ -3203,7 +3203,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-09109",
@@ -3223,7 +3223,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02502",
@@ -3243,7 +3243,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07504",
@@ -3263,7 +3263,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05010",
@@ -3283,7 +3283,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02101",
@@ -3303,7 +3303,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-05005",
@@ -3323,7 +3323,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07200",
@@ -3343,7 +3343,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-11011",
@@ -3363,7 +3363,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07107",
@@ -3383,7 +3383,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-06111",
@@ -3403,7 +3403,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-07004",
@@ -3423,7 +3423,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-02302",
@@ -3443,7 +3443,7 @@
         "accesos": 1
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     },
     {
       "id": "estacion-12007",
@@ -3463,7 +3463,7 @@
         "accesos": 2
       },
       "fuente": "TransMilenio S.A. - datosabiertos.bogota.gov.co",
-      "ultima_actualizacion": "2026-12-07T17:49:19.231Z"
+      "ultima_actualizacion": "2026-12-14T23:50:05.712Z"
     }
   ]
 }
